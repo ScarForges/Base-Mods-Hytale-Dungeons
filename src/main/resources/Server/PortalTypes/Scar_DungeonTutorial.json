@@ -1,0 +1,24 @@
+{
+  "InstanceId": "ScarForges_Dungeon_01",
+  "Description": {
+    "DisplayName": "server.scarinstances.dungeon.tutorial.name",
+    "FlavorText": "server.scarinstances.dungeon.tutorial.description",
+    "ThemeColor": "#8B5CF6",
+    "SplashImage": "DefaultArtwork.png",
+    "Objectives": [
+      "server.scarinstances.dungeon.tutorial.obj1",
+      "server.scarinstances.dungeon.tutorial.obj2"
+    ],
+    "Tips": [
+      "server.scarinstances.dungeon.tutorial.tip1",
+      "server.scarinstances.dungeon.tutorial.tip2"
+    ]
+  },
+  "VoidInvasionEnabled": false,
+  "PlayerSpawn": {
+    "Y": 140,
+    "ScanHeight": 50,
+    "MinRadius": 5,
+    "MaxRadius": 60
+  }
+}

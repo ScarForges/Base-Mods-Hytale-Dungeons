@@ -1,0 +1,6 @@
+server.items.Scar_InstancePortal.name=Portal de Instancia
+server.items.Scar_InstancePortal.description=Pisa este portal para entrar a una mazmorra privada. Tienes 5 minutos!
+server.items.Scar_WorldPortal.name=Portal de Mundo
+server.items.Scar_WorldPortal.description=Pisa este portal para teletransportarte a MUNDOSCAR.
+server.items.Scar_PortalKey_Tutorial.name=Llave de Mazmorra
+server.items.Scar_PortalKey_Tutorial.description=Un fragmento magico que abre el portal de la mazmorra tutorial.

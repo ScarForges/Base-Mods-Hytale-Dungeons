@@ -1,0 +1,6 @@
+server.items.Scar_InstancePortal.name=Instance Portal
+server.items.Scar_InstancePortal.description=Step on this portal to enter a private dungeon. You have 5 minutes!
+server.items.Scar_WorldPortal.name=World Portal
+server.items.Scar_WorldPortal.description=Step on this portal to teleport to MUNDOSCAR.
+server.items.Scar_PortalKey_Tutorial.name=Dungeon Key
+server.items.Scar_PortalKey_Tutorial.description=A magical shard that opens the tutorial dungeon portal.
